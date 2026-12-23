@@ -1,0 +1,37 @@
+/* Gigzen Mobility theme: street and consumer. Jet black and white with a lime
+   signal colour, Plus Jakarta Sans, rounded shapes. Loaded after gz.css.
+   Contrast (measured): lime #C6F432 on black 15.4:1 (and black on lime) ·
+   olive #3F6212 on white 7.1:1 · #C9C9C9 on black 12.0:1 · muted #5E5E5E
+   on white 6.5:1 · roadmap tag #2F4A0D on #F6FFDA 9.6:1. */
+:root{
+  --navy:#0A0A0A; --navy-2:#171717; --deep:#000;
+  --indigo:#C6F432; --indigo-ink:#3F6212; --cyan:#C6F432;
+  --ink:#0A0A0A; --body:#363636; --muted:#5E5E5E;
+  --line:#E7E7E2; --mist:#F4F4EF; --on-navy:#C9C9C9;
+  --display:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+h1,h2,h3{font-weight:800;letter-spacing:-.04em}
+.btn{border-radius:999px}
+.btn-primary{background:var(--indigo);color:#0A0A0A}
+.btn-primary:hover{background:#B4E21F}
+.nav-links .btn{color:#0A0A0A}
+.eyebrow::before{width:10px;height:10px;border-radius:50%}
+.hero-media::after{background:linear-gradient(90deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.78) 40%,rgba(0,0,0,.3) 78%,rgba(0,0,0,.15) 100%),
+  linear-gradient(0deg,rgba(0,0,0,.9) 0%,transparent 40%)}
+.bgvid::after{background:linear-gradient(90deg,rgba(0,0,0,.94) 0%,rgba(0,0,0,.82) 45%,rgba(0,0,0,.5) 100%)}
+.reel figure{border-radius:0}
+.cols{border-top-width:3px}
+.col{border-radius:0}
+.shot .frame{background:linear-gradient(160deg,#1B1B1B,#2A2F12);border-radius:28px}
+.appdl{border-radius:24px;border-top:1px solid var(--line);box-shadow:0 24px 50px -40px rgba(0,0,0,.5)}
+.appdl .meta{border-radius:0}
+.notice,.note{border-radius:18px;border-left-color:#C6F432;border-left-width:6px}
+.state{border-radius:999px;border-color:#C6F432;background:#F6FFDA;color:#2F4A0D}
+.fig b{color:#0A0A0A}
+.split-art video{border-radius:28px}
+.steps .n{-webkit-text-stroke-color:#C6F432}
+.mist .steps .n{color:#0A0A0A;-webkit-text-stroke:0;font-size:48px}
+.hero-strip a:hover{background:rgba(198,244,50,.06)}
+.groupbar a[aria-current]{color:#C6F432}
+.brand .unit{color:#C6F432}

@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gigzen Mobility — Waggle, one delivery on three apps</title>
+<meta name="description" content="Gigzen Mobility builds Waggle: local delivery on three connected Android apps for customers, shops and riders, with Waggle Send for parcels. Verified riders, a code at pickup and at the door, and the rider keeps the full fare. In closed testing. Bhubaneswar, India.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="canonical" href="https://shakhtar-sankur.github.io/gigzen-mobility/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%234F46E5'/><path fill='%23FFFFFF' d='M33.19 10 L54 20.4 L44.6 25.2 L33.66 19.6 L20.2 27 L20.2 38.5 L33.19 44.4 L44.5 38.6 L30.34 34.5 L30.5 30.9 L44.43 25.4 L54 29.8 L54 42.6 L33.5 54 L10 42.6 L10 22.5 Z'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="gz.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="fx.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="groupbar"><div class="wrap"><b>Gigzen Group</b><nav aria-label="Gigzen sites"><a href="https://shakhtar-sankur.github.io/gigzen/">Gigzen</a><a href="https://shakhtar-sankur.github.io/gigzen-mobility/" aria-current="page">Mobility · Waggle</a><a href="https://shakhtar-sankur.github.io/populace/">Labs · Populace</a><a href="https://shakhtar-sankur.github.io/gigzen-civic/">Civic</a></nav></div></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a class="brand" href="https://shakhtar-sankur.github.io/gigzen-mobility/"><svg class="logo" viewBox="46 91 4628 1023" role="img" aria-label="Gigzen"><path fill="currentColor" transform="translate(0 60) scale(15.625)" d="M33.19 2 L60.1 14.82 L48.54 20.68 L33.66 13.4 L16.25 23.06 L15.14 23.85 L15.14 40.15 L33.19 47.91 L49.02 39.84 L49.34 38.73 L48.54 38.25 L30.34 33.66 L30.5 30.97 L44.43 24.01 L61.05 29.86 L61.05 46.64 L33.5 62 L2.95 46.64 L2.95 17.51 L33.03 2.16 Z"/><g fill="currentColor"><path transform="translate(1318.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(1981.0 900) scale(1 -1)" d="M105 0V543H244V0ZM29 439V543H244V439Z"/><path transform="translate(2286.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(2949.0 900) scale(1 -1)" d="M44 0V110L312 432V416L291 444L308 436H43V543H457V433L189 111V126L211 98L194 107H468V0Z"/><path transform="translate(3426.0 900) scale(1 -1)" d="M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z"/><path transform="translate(4026.0 900) scale(1 -1)" d="M79 0V543H189V310H179Q179 393 201.0 448.5Q223 504 266.5 532.0Q310 560 375 560H381Q478 560 528.0 497.5Q578 435 578 311V0H439V323Q439 373 410.5 404.0Q382 435 332 435Q281 435 249.5 403.5Q218 372 218 319V0Z"/></g><polygon fill="#8F8AFF" points="2136.5,118.6 2225.5,161.3 2225.5,271.7 2136.5,314.4 2047.5,271.7 2047.5,161.3"/></svg><span class="unit">Mobility</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <nav class="nav-links" id="nav-links">
+      <a href="#platform">Platform</a>
+      <a href="#apps">The apps</a>
+      <a href="#trust">Trust</a>
+      <a href="#roadmap">Roadmap</a>
+      <a class="btn btn-primary" href="#download">Get the apps</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-media" aria-hidden="true">
+      <video muted loop playsinline preload="none" poster="v/street-night.jpg" data-fx-src="v/street-night.mp4" aria-hidden="true"></video>
+    </div>
+    <div class="hero-route" data-fx-route aria-hidden="true"></div>
+    <div class="wrap">
+      <span class="eyebrow rv">Gigzen Mobility · Waggle</span>
+      <h1 class="rv">One delivery. Three <span class="hl">apps.</span></h1>
+      <p class="lede rv">Customers order from the shops around them or send a parcel across town. The shop hands
+        it to a verified rider, and the rider keeps the full fare. Built in Bhubaneswar.</p>
+      <div class="cta rv">
+        <a class="btn btn-primary" href="#download">Get the apps <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#apps">See how it works</a>
+      </div>
+      <p class="small-status rv">In closed testing · Android 7.0 and later · Not on Google Play yet</p>
+    </div>
+    <nav class="hero-strip" aria-label="The apps">
+      <div class="wrap">
+        <a href="#apps"><small>For customers</small><b>Waggle <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></b></a>
+        <a href="#apps"><small>For shops</small><b>Waggle Business <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></b></a>
+        <a href="#apps"><small>For riders</small><b>Waggle Gig <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></b></a>
+      </div>
+    </nav>
+  </section>
+
+  <section class="figures" aria-label="Key figures">
+    <div class="wrap figs">
+      <div class="fig rv"><b data-count="3">3</b><span>connected apps: customers, shops and riders</span></div>
+      <div class="fig rv"><b data-count="150">150</b><span>attacks on the database rules in testing, all blocked</span></div>
+      <div class="fig rv"><b data-count="42">42</b><span>steps tested live across all three apps</span></div>
+      <div class="fig rv"><b data-count="4">4</b><span>digit codes at pickup and at the door</span></div>
+    </div>
+  </section>
+
+  <section id="platform">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <span class="eyebrow rv">The platform</span>
+          <h2 class="rv">One network for every <span class="hl">delivery.</span></h2>
+        </div>
+        <p class="rv">A neighbourhood shop, the person ordering from it and the rider carrying the order each see
+          only their own piece of a delivery. Waggle puts all three on one network: every step shared live, checked
+          with a code, and paid in the open.</p>
+      </div>
+      <div class="cols four">
+        <div class="col rv"><h3>Waggle</h3><p>For customers. Order from nearby shops, alone or as a group, now or
+          later, and follow the rider to your door. Or send a parcel with Waggle Send.</p></div>
+        <div class="col rv"><h3>Waggle Business</h3><p>For shops. Take orders, turn each one into a delivery in a
+          tap, watch the rider on a map, and keep GST invoices and payments in one place.</p></div>
+        <div class="col rv"><h3>Waggle Gig</h3><p>For riders. Offers nearby with the fare up front, spoken
+          directions to the shop and the door, and earnings by the hour. The whole fare is the rider's.</p></div>
+        <div class="col rv"><h3>Waggle Send</h3><p>Parcels across town: documents, keys, a lunch left at home.
+          Bike-size, up to 10&nbsp;kg. The price is shown first, and the rider is paid directly.</p></div>
+      </div>
+      <p class="note rv">Checked with our own tests: 150 attacks on the database rules, all blocked, and 42 steps
+        clicked through all three apps live, from a new rider's verification to the rating at the end of a delivery.</p>
+    </div>
+  </section>
+
+  <section class="reel-sec navy" aria-labelledby="reel-title">
+    <div class="wrap reel-head">
+      <span class="eyebrow rv">One network</span>
+      <h2 class="rv" id="reel-title">Shops, customers and riders on one <span class="hl">platform.</span></h2>
+    </div>
+    <div class="reel">
+      <figure><video muted loop playsinline preload="none" poster="v/market.jpg" data-fx-src="v/market.mp4" aria-hidden="true"></video><figcaption><small>Waggle Business</small><b>Neighbourhood shops</b><span>Turn every order into a delivery in one tap, and pay riders directly.</span></figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="v/phone-night.jpg" data-fx-src="v/phone-night.mp4" aria-hidden="true"></video><figcaption><small>Waggle</small><b>Customers</b><span>Order from the shops nearby or send a parcel across town, and follow it to the door.</span></figcaption></figure>
+      <figure><video muted loop playsinline preload="none" poster="v/courier-truck.jpg" data-fx-src="v/courier-truck.mp4" aria-hidden="true"></video><figcaption><small>Waggle Gig</small><b>Riders</b><span>Verified before the first delivery, paid the full fare, with a code at pickup and at the door.</span></figcaption></figure>
+    </div>
+    <p class="wrap reel-note">Stock footage. The people shown are not Waggle users.</p>
+  </section>
+
+  <section id="apps" class="navy">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <span class="eyebrow rv">The apps</span>
+          <h2 class="rv">One order, start to <span class="hl">finish.</span></h2>
+        </div>
+        <p class="rv">Real screens from the three apps in closed testing.</p>
+      </div>
+      <div class="shots">
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-gig-home.jpg" width="780" height="1646" loading="lazy" alt="Waggle Gig: the rider online, today's earnings, and a delivery offer with its countdown."></div>
+          <span class="app">Waggle Gig</span><h3>Offers you can see coming</h3>
+          <p>The fare, how far the pickup is and the trip, with 45 seconds to take it. The fare is the rider's, all of it.</p></div>
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-gig-nav.jpg" width="780" height="1646" loading="lazy" alt="Waggle Gig: the job in hand, with turn-by-turn directions to the shop on a map."></div>
+          <span class="app">Waggle Gig</span><h3>Turn-by-turn, spoken</h3>
+          <p>Directions to the shop and then the door, read aloud, rerouting after a missed turn and keeping the rider on the road.</p></div>
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-biz-live.jpg" width="780" height="1646" loading="lazy" alt="Waggle Business: today's deliveries, riders to pay, and the live map of a rider coming to the shop."></div>
+          <span class="app">Waggle Business</span><h3>The shop sees its rider</h3>
+          <p>Orders become deliveries in one tap, each with a 4-digit handover code, and a live map of the rider on the way.</p></div>
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-customer-track.jpg" width="780" height="1646" loading="lazy" alt="Waggle: the rider on the way with a four-minute countdown, the delivery code, and the route on a map."></div>
+          <span class="app">Waggle</span><h3>Tracking to the minute</h3>
+          <p>Follow the rider on the road with a countdown. The delivery code is for the door, never for a call.</p></div>
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-send.jpg" width="780" height="1646" loading="lazy" alt="Waggle Send: the pickup and delivery codes, and paying the rider by UPI."></div>
+          <span class="app">Waggle Send</span><h3>Send a parcel</h3>
+          <p>Both codes on your phone, the rider's verified UPI ID to pay at pickup, and a tracking link to share with the person receiving it.</p></div>
+        <div class="shot rv"><div class="frame"><img src="shots/waggle-rate.jpg" width="780" height="1646" loading="lazy" alt="Waggle: rating the rider five stars after delivery."></div>
+          <span class="app">Waggle</span><h3>Every delivery is rated</h3>
+          <p>Customers, senders and shops rate the rider. The rider sees an average, never who rated; Gigzen follows up on low ones.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trust" class="mist">
+    <div class="wrap split">
+      <div class="split-art rv">
+        <video muted loop playsinline preload="none" poster="v/rider-address.jpg" data-fx-src="v/rider-address.mp4" aria-hidden="true"></video>
+      </div>
+      <div>
+        <span class="eyebrow rv">Trust and safety</span>
+        <h2 class="rv">Trust, checked at every <span class="hl">step.</span></h2>
+        <p class="rv" style="margin-top:20px">A stranger comes to the door and a shop hands over what it sold. Waggle is
+          built so both can be sure of who they are dealing with.</p>
+        <ol class="steps">
+          <li class="rv"><span class="n">01</span><div><h3>Everyone is verified</h3>
+            <p>Riders send an ID, a selfie and, on a motorbike, their driving licence and RC. Shops send PAN, their
+              licences and a photo of the shop. A person at Gigzen checks each one before the first delivery.</p></div></li>
+          <li class="rv"><span class="n">02</span><div><h3>A code at both ends</h3>
+            <p>The shop gives the rider a pickup code; the customer gives a delivery code only at the door. A parcel
+              is photographed when it is picked up.</p></div></li>
+          <li class="rv"><span class="n">03</span><div><h3>Only what each person needs</h3>
+            <p>A rider sees the full address and phone numbers only while carrying the order. A shop sees only its own
+              riders on its map, and only while they carry its orders.</p></div></li>
+          <li class="rv"><span class="n">04</span><div><h3>Pay that is out in the open</h3>
+            <p>The rider keeps the whole fare. Shops pay riders straight to their UPI and record it, and a rider can flag
+              a payment that never arrived.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="roadmap">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <span class="eyebrow rv">Roadmap</span>
+          <h2 class="rv">What comes <span class="hl">next.</span></h2>
+        </div>
+        <p class="rv">Built and tested, and waiting on the last pieces before they are switched on.</p>
+      </div>
+      <div class="cols">
+        <div class="col rv"><h3>Sign in with a code</h3><p>A mobile number and a 6-digit code by SMS, with no password
+          to remember.</p><span class="state">Built · switching on soon</span></div>
+        <div class="col rv"><h3>Pay online</h3><p>UPI, cards and netbanking, with the shop's share sent straight to its
+          bank.</p><span class="state">Built · after company registration</span></div>
+        <div class="col rv"><h3>Waggle Drive</h3><p>Rides, on the same network of verified riders.</p>
+          <span class="state">Planned</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download" class="mist">
+    <div class="wrap">
+      <div class="sechead">
+        <div>
+          <span class="eyebrow rv">Download</span>
+          <h2 class="rv">Install the apps on your <span class="hl">phone.</span></h2>
+        </div>
+        <p class="rv">The three apps are in closed testing and are not on Google Play yet. These builds can be
+          installed directly.</p>
+      </div>
+      <div class="apps3">
+        <div class="appdl rv">
+          <h3>Waggle</h3>
+          <p class="for">For customers. Order from nearby shops, send parcels, track the rider.</p>
+          <div class="meta"><span>Version<b>1.1.0</b></span><span>Build<b>5</b></span><span>Size<b>8.3 MB</b></span><span>Requires<b>Android 7.0+</b></span></div>
+          <a class="btn btn-primary" href="https://shakhtar-sankur.github.io/gigzen/Waggle-1.1.0.apk" download>Download Waggle 1.1.0</a>
+          <p class="hash">SHA-256 · d6acf20c1c146c5fe15984a8769dafbd5c91ce24c33ff3ac0b35bf2fa33dac93</p>
+        </div>
+        <div class="appdl rv">
+          <h3>Waggle Business</h3>
+          <p class="for">For shops. Orders, deliveries, the live map, invoices.</p>
+          <div class="meta"><span>Version<b>1.2.0</b></span><span>Build<b>6</b></span><span>Size<b>8.3 MB</b></span><span>Requires<b>Android 7.0+</b></span></div>
+          <a class="btn btn-primary" href="https://shakhtar-sankur.github.io/gigzen/WaggleBusiness-1.2.0.apk" download>Download Waggle Business 1.2.0</a>
+          <p class="hash">SHA-256 · 0658a84eb8a4fb09dc2df2f43e5cb7e17a68c5e172ab352eb3e7e81f9fdd7c2a</p>
+        </div>
+        <div class="appdl rv">
+          <h3>Waggle Gig</h3>
+          <p class="for">For riders. It replaces the earlier Waggle 1.4 rider app and installs over it.</p>
+          <div class="meta"><span>Version<b>1.6.2</b></span><span>Build<b>20</b></span><span>Size<b>8.4 MB</b></span><span>Requires<b>Android 7.0+</b></span></div>
+          <a class="btn btn-primary" href="https://shakhtar-sankur.github.io/gigzen/WaggleGig-1.6.2.apk" download>Download Waggle Gig 1.6.2</a>
+          <p class="hash">SHA-256 · 0e8af4813bb545e71a16910cb19c4326b1623d0beb16a21fa125cd7f78605e62</p>
+        </div>
+      </div>
+      <div class="notice rv"><b>These install from outside Google Play.</b> Android will warn you first, and that is
+        correct. Only continue if you downloaded the file from this page. If you tried an earlier test build of Waggle
+        or Waggle Business, uninstall it first.
+        <ol class="install">
+          <li>Download the file on your Android phone.</li>
+          <li>Open it. Android asks whether your browser may install apps. Allow it for the browser only.</li>
+          <li>Install, then turn that permission off again. The apps do not need it.</li>
+        </ol>
+      </div>
+      <p class="fine rv">All three are signed with Gigzen's release key. If you got a file anywhere else, check its
+        SHA-256 matches before installing. The apps ask for your location, camera or photos only when a feature needs them.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="navy contact">
+    <div class="bgvid"><video muted loop playsinline preload="none" poster="v/door-delivery.jpg" data-fx-src="v/door-delivery.mp4" aria-hidden="true"></video></div>
+    <div class="wrap">
+      <span class="eyebrow rv">Partner with Gigzen Mobility</span>
+      <h2 class="rv">Run a shop or a <span class="hl">fleet?</span></h2>
+      <p class="lede rv">Tell us about your deliveries. We will say plainly whether Waggle fits today, and what a small
+        trial in your neighbourhood would take.</p>
+      <div class="cta rv">
+        <a class="btn btn-primary" href="mailto:sankur.kundu.tw@gmail.com">Contact us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="https://shakhtar-sankur.github.io/gigzen/">Gigzen Group</a>
+      </div>
+      <a class="mail rv" href="mailto:sankur.kundu.tw@gmail.com">sankur.kundu.tw@gmail.com</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="https://shakhtar-sankur.github.io/gigzen/"><svg class="logo" viewBox="46 91 4628 1023" role="img" aria-label="Gigzen"><path fill="currentColor" transform="translate(0 60) scale(15.625)" d="M33.19 2 L60.1 14.82 L48.54 20.68 L33.66 13.4 L16.25 23.06 L15.14 23.85 L15.14 40.15 L33.19 47.91 L49.02 39.84 L49.34 38.73 L48.54 38.25 L30.34 33.66 L30.5 30.97 L44.43 24.01 L61.05 29.86 L61.05 46.64 L33.5 62 L2.95 46.64 L2.95 17.51 L33.03 2.16 Z"/><g fill="currentColor"><path transform="translate(1318.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(1981.0 900) scale(1 -1)" d="M105 0V543H244V0ZM29 439V543H244V439Z"/><path transform="translate(2286.0 900) scale(1 -1)" d="M291 -214Q252 -214 211.5 -211.0Q171 -208 136 -203V-87Q172 -91 213.0 -94.5Q254 -98 290 -98Q357 -98 398.5 -82.0Q440 -66 459.5 -31.5Q479 3 479 56V163L509 231Q506 156 478.0 103.5Q450 51 402.0 23.5Q354 -4 291 -4Q235 -4 189.5 17.0Q144 38 111.5 75.0Q79 112 61.0 162.0Q43 212 43 269V290Q43 347 61.5 396.5Q80 446 114.0 483.0Q148 520 195.0 540.0Q242 560 299 560Q366 560 415.5 531.0Q465 502 493.0 447.0Q521 392 524 312L500 308V543H610V64Q610 -35 576.0 -96.0Q542 -157 471.5 -185.5Q401 -214 291 -214ZM331 115Q371 115 404.0 133.0Q437 151 457.0 185.0Q477 219 477 267V302Q477 348 456.5 380.0Q436 412 403.0 428.5Q370 445 331 445Q287 445 253.5 424.5Q220 404 201.0 367.0Q182 330 182 279Q182 229 201.0 192.0Q220 155 253.5 135.0Q287 115 331 115Z"/><path transform="translate(2949.0 900) scale(1 -1)" d="M44 0V110L312 432V416L291 444L308 436H43V543H457V433L189 111V126L211 98L194 107H468V0Z"/><path transform="translate(3426.0 900) scale(1 -1)" d="M322 -19Q252 -19 199.5 5.0Q147 29 112.5 69.5Q78 110 60.5 160.0Q43 210 43 262V281Q43 335 60.5 385.5Q78 436 112.5 475.5Q147 515 198.0 538.5Q249 562 316 562Q404 562 463.5 523.5Q523 485 553.0 422.5Q583 360 583 288V238H102V323H496L453 281Q453 333 438.0 370.0Q423 407 392.5 427.0Q362 447 316 447Q270 447 238.0 426.0Q206 405 189.5 365.5Q173 326 173 271Q173 220 189.0 180.5Q205 141 238.0 118.5Q271 96 322 96Q373 96 405.0 116.5Q437 137 446 167H574Q562 111 528.0 69.0Q494 27 441.5 4.0Q389 -19 322 -19Z"/><path transform="translate(4026.0 900) scale(1 -1)" d="M79 0V543H189V310H179Q179 393 201.0 448.5Q223 504 266.5 532.0Q310 560 375 560H381Q478 560 528.0 497.5Q578 435 578 311V0H439V323Q439 373 410.5 404.0Q382 435 332 435Q281 435 249.5 403.5Q218 372 218 319V0Z"/></g><polygon fill="#8F8AFF" points="2136.5,118.6 2225.5,161.3 2225.5,271.7 2136.5,314.4 2047.5,271.7 2047.5,161.3"/></svg></a>
+        <small>Gigzen · Technology company<br>Headquartered in Bhubaneswar, Odisha, India</small>
+      </div>
+      <div>
+        <h4>Divisions</h4>
+        <a href="https://shakhtar-sankur.github.io/gigzen-mobility/">Mobility · Waggle</a>
+        <a href="https://shakhtar-sankur.github.io/populace/">Labs · Populace</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen-civic/">Civic</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="https://shakhtar-sankur.github.io/gigzen/">Gigzen Group</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/#leadership">Leadership</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/test-report.html">Test report</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/product-sheet.html">Product sheet</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/Gigzen-Company-Portfolio.pdf">Company portfolio</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="https://shakhtar-sankur.github.io/gigzen/privacy.html">Privacy</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/terms.html">Terms</a>
+        <a href="https://shakhtar-sankur.github.io/gigzen/delete-account.html">Delete account</a>
+        <a href="mailto:sankur.kundu.tw@gmail.com">Contact</a>
+      </div>
+    </div>
+    <p class="legal">© 2026 Gigzen · Photographs from Pexels and video from Mixkit, both under free licences. The people pictured are not Waggle users.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  document.documentElement.classList.add("js");
+  var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Menu: closes on any link, on Escape, and when the window widens past the breakpoint. */
+  var burger = document.getElementById("burger"), links = document.getElementById("nav-links");
+  function close() { links.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); }
+  burger.addEventListener("click", function () {
+    burger.setAttribute("aria-expanded", links.classList.toggle("open") ? "true" : "false");
+  });
+  links.addEventListener("click", function (e) { if (e.target.closest("a")) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+  matchMedia("(min-width: 961px)").addEventListener("change", function (m) { if (m.matches) close(); });
+
+  var header = document.querySelector("header");
+  addEventListener("scroll", function () { header.classList.toggle("stuck", scrollY > 8); }, { passive: true });
+
+  /* Reveal. Everything shows after 1.5 seconds regardless: a page that needs an
+     observer to become readable is a blank page when the observer doesn't fire. */
+  var rv = [].slice.call(document.querySelectorAll(".rv"));
+  if (calm || !("IntersectionObserver" in window)) {
+    rv.forEach(function (el) { el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var sibs = [].slice.call(e.target.parentNode.children);
+        e.target.style.transitionDelay = Math.min(sibs.indexOf(e.target), 5) * 80 + "ms";
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    rv.forEach(function (el) { io.observe(el); });
+    setTimeout(function () { rv.forEach(function (el) { el.classList.add("in"); }); }, 1500);
+  }
+
+  /* Key figures count up once, when they first appear. */
+  var counters = [].slice.call(document.querySelectorAll("[data-count]"));
+  function count(el) {
+    var target = +el.getAttribute("data-count");
+    if (calm) { el.textContent = target; return; }
+    var t0 = null;
+    requestAnimationFrame(function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min((ts - t0) / 1200, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    });
+  }
+  if ("IntersectionObserver" in window) {
+    var co = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { count(e.target); co.unobserve(e.target); } });
+    }, { threshold: 0.5 });
+    counters.forEach(function (el) { co.observe(el); });
+  }
+})();
+</script>
+<script src="fx.js" defer></script>
+</body>
+</html>
