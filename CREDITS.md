@@ -7,11 +7,11 @@ are Waggle users, and nothing on the site should say or imply they are.
 
 | File | Source |
 |---|---|
-| v/street-night.mp4 | https://mixkit.co/free-stock-video/city-street-traffic-by-night-6754/ |
-| v/market.mp4 | https://mixkit.co/free-stock-video/market-shoppers-992/ |
-| v/phone-night.mp4 | https://mixkit.co/free-stock-video/hands-texting-on-a-mobile-phone-at-night-14669/ |
-| v/courier-truck.mp4 | https://mixkit.co/free-stock-video/courier-worker-preparing-boxes-on-a-loading-truck-31346/ |
-| v/rider-address.mp4 | https://mixkit.co/free-stock-video/delivery-man-looking-for-an-address-on-the-street-31136/ |
+| v/m-hero.mp4 | https://mixkit.co/free-stock-video/ride-through-the-streets-of-london-4263/ |
+| v/m-shops.mp4 | https://mixkit.co/free-stock-video/people-selecting-fruit-and-vegetables-at-an-outdoor-market-983/ |
+| v/m-customers.mp4 | https://mixkit.co/free-stock-video/woman-exploring-an-online-sales-page-on-her-cell-phone-42136/ |
+| v/m-riders.mp4 | https://mixkit.co/free-stock-video/postman-delivering-a-package-to-a-girl-42164/ |
+| v/m-trust.mp4 | https://mixkit.co/free-stock-video/woman-at-the-door-of-her-house-receives-a-parcel-31297/ |
 | v/door-delivery.mp4 | https://mixkit.co/free-stock-video/delivering-a-package-to-the-door-of-a-house-31155/ |
 
 App screenshots in shots/ are real screens from the Waggle apps in closed testing.
